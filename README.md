@@ -6,6 +6,10 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Quantitative+Developer+%7C+Low-Latency+Go;AI+%26+LLM+Systems+Architect+%7C+Autonomous+AI+Agents;IIT+Kharagpur+(B.Tech+CGPA+8.16%2F10);In-Memory+Matching+Engines+%26+LOB+Simulators)](https://git.io/typing-svg)
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=efforts-maximus&label=PROFILE%20VIEWS&color=00f2fe&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/bhavya-jain-4a5334318/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -84,12 +88,17 @@ type QuantitativeDeveloper struct {
 
 ---
 
-## 📊 GitHub Analytics & Activity
+## 📊 Engineering Activity & Contribution Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=efforts-maximus&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F2FE&icon_color=00E676&text_color=C9D1D9" alt="Bhavya's GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=efforts-maximus&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F2FE&text_color=C9D1D9" alt="Top Languages" width="48%" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=efforts-maximus&theme=tokyo-night&bg_color=0D1117&color=00F2FE&line=00E676&point=FFFFFF&hide_border=true" alt="Bhavya's Activity Wave" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=efforts-maximus&theme=tokyonight&hide_border=true&background=0D1117&ring=00F2FE&fire=00E676&currStreakLabel=00F2FE" alt="Streak Stats" width="80%" />
+</p>
 
 </div>
 
