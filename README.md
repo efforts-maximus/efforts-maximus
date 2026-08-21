@@ -3,7 +3,7 @@
 # 🚀 Bhavya Jain
 ### Quantitative Developer & AI Systems Engineer | IIT Kharagpur
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Quantitative+Developer+%7C+Low-Latency+Go;AI+%26+LLM+Systems+Architect+%7C+Llama-3.3;IIT+Kharagpur+(B.Tech+CGPA+8.16%2F10);In-Memory+Matching+Engines+%26+LOB+Simulators)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Quantitative+Developer+%7C+Low-Latency+Go;AI+%26+LLM+Systems+Architect+%7C+Autonomous+AI+Agents;IIT+Kharagpur+(B.Tech+CGPA+8.16%2F10);In-Memory+Matching+Engines+%26+LOB+Simulators)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bhavya-jain-4a5334318/">
@@ -32,7 +32,7 @@ package bhavya
 type QuantitativeDeveloper struct {
     Name        string   // "Bhavya Jain"
     AlmaMater   string   // "IIT Kharagpur (CGPA: 8.16 / 10)"
-    CoreFocus   []string // {"Low-Latency Matching Engines", "LOB Simulators", "LLM Agents"}
+    CoreFocus   []string // {"Low-Latency Matching Engines", "LOB Simulators", "Autonomous AI Agents"}
     Languages   []string // {"Go", "C++", "Python", "SQL", "TypeScript"}
     Status      string   // "Open for High-Impact Remote Quant & AI Systems Roles"
 }
@@ -48,7 +48,7 @@ type QuantitativeDeveloper struct {
 | :--- | :--- |
 | **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC292B?style=flat-square&logo=postgresql&logoColor=white) |
 | **Quant & Low Latency** | ![LOB](https://img.shields.io/badge/In--Memory_LOB-00E676?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white) ![GBM Sim](https://img.shields.io/badge/GBM_Market_Sim-FF6D00?style=flat-square) ![Order Routing](https://img.shields.io/badge/Matching_Engine-7928CA?style=flat-square) |
-| **AI / LLM & Agents** | ![Llama 3.3](https://img.shields.io/badge/Llama_3.3_70B-0467DF?style=flat-square&logo=meta&logoColor=white) ![Supabase Vector](https://img.shields.io/badge/Supabase_Vector-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) |
+| **AI Systems & Agents** | ![AI Agents](https://img.shields.io/badge/Autonomous_AI_Agents-0467DF?style=flat-square&logo=openai&logoColor=white) ![Supabase Vector](https://img.shields.io/badge/Supabase_Vector-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) |
 | **Cloud & DevOps** | ![AWS ECS](https://img.shields.io/badge/AWS_ECS_Fargate-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![SQLite WAL](https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
 
 </div>
@@ -76,10 +76,10 @@ type QuantitativeDeveloper struct {
 ---
 
 ### 🧠 2. Frammer AI — Autonomous NLQ Text-to-SQL Analytics Agent
-> *Semantic vector-retrieval pipeline eliminating LLM hallucinations in enterprise data workflows.*
+> *Semantic vector-retrieval pipeline eliminating hallucinations in enterprise data workflows.*
 
-- **Text-to-SQL Engine:** Autonomous Natural Language Query interface translating plain English prompts into production SQL via **Llama-3.3-70b**.
-- **Vector Schema Pruning:** Embeds database DDLs in **Supabase Vector Search**, slashing LLM token consumption by **70%** and preventing schema hallucinations.
+- **Autonomous Text-to-SQL Agent:** Natural Language Query interface translating plain English prompts into production SQL via autonomous AI agent pipelines.
+- **Vector Schema Pruning:** Embeds database DDLs in **Supabase Vector Search**, slashing token consumption by **70%** and preventing schema hallucinations.
 - **High Concurrency:** Scaled parallel analytics dashboard rendering using a multi-threaded Python `ThreadPoolExecutor`.
 
 ---
@@ -102,6 +102,6 @@ type QuantitativeDeveloper struct {
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavya-jain-4a5334318/)
 [![Email Me](https://img.shields.io/badge/Email_Bhavya-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhavyajain200569@gmail.com)
 
-*Designed with precision for Quantitative Trading & AI Engineering.*
+*Designed with precision for Quantitative Trading & AI Systems Engineering.*
 
 </div>
