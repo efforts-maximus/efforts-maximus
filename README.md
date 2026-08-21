@@ -88,22 +88,6 @@ type QuantitativeDeveloper struct {
 
 ---
 
-## 📊 Engineering Activity & Contribution Analytics
-
-<div align="center">
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=efforts-maximus&theme=tokyo-night&bg_color=0D1117&color=00F2FE&line=00E676&point=FFFFFF&hide_border=true" alt="Bhavya's Activity Wave" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=efforts-maximus&theme=tokyonight&hide_border=true&background=0D1117&ring=00F2FE&fire=00E676&currStreakLabel=00F2FE" alt="Streak Stats" width="80%" />
-</p>
-
-</div>
-
----
-
 <div align="center">
 
 ### 📬 Let's Connect & Build High-Performance Systems!
