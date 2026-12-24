@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 38" width="184" height="38" role="img" aria-label="Live Exchange Demo">
+  <rect x="0.75" y="0.75" width="182.5" height="36.5" rx="19" fill="#10140E" stroke="#365314" stroke-width="1.2"/>
+  <circle cx="24" cy="19" r="3.5" fill="#B4F838"/>
+  <text x="38" y="23" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#D9F99D">LIVE EXCHANGE ↗</text>
+</svg>

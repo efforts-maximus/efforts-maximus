@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 38" width="120" height="38" role="img" aria-label="X / Twitter">
+  <rect x="0.75" y="0.75" width="118.5" height="36.5" rx="19" fill="#101217" stroke="#2D313B" stroke-width="1.2"/>
+  <circle cx="24" cy="19" r="3.5" fill="#FAFAFA"/>
+  <text x="38" y="23" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#F4F4F5">X.COM ↗</text>
+</svg>

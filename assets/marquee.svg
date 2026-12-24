@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" role="img" aria-label="Core stack ticker">
+  <defs>
+    <linearGradient id="railFadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C0C10"/>
+      <stop offset="100%" stop-color="#0C0C10" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="railFadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C0C10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0C0C10"/>
+    </linearGradient>
+    <clipPath id="railClip">
+      <rect x="1" y="1" width="1198" height="46" rx="12"/>
+    </clipPath>
+    <style>
+      .t { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 2px; fill: #A1A1AA; }
+      .d { fill: #B4F838; font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; }
+      @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-1386px); }
+      }
+      .track { animation: scroll 28s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#railClip)">
+    <rect width="1200" height="48" fill="#0C0C10"/>
+    <g class="track">
+      <text x="20" y="29" class="t">GO<tspan class="d" dx="18">◆</tspan><tspan dx="18">LIMIT ORDER BOOK</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">C++</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">PYTHON</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">NEURO-SYMBOLIC AI</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">2-STAGE FCFF DCF</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">SCIPY BRENTQ</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">MONTE CARLO 10K</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">GBM SIMULATION</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">WEBSOCKETS</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">CREWAI</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">NEXT.JS 16</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">SQLITE WAL</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">AWS ECS</tspan><tspan class="d" dx="18">◆</tspan></text>
+      <text x="1406" y="29" class="t">GO<tspan class="d" dx="18">◆</tspan><tspan dx="18">LIMIT ORDER BOOK</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">C++</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">PYTHON</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">NEURO-SYMBOLIC AI</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">2-STAGE FCFF DCF</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">SCIPY BRENTQ</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">MONTE CARLO 10K</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">GBM SIMULATION</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">WEBSOCKETS</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">CREWAI</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">NEXT.JS 16</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">SQLITE WAL</tspan><tspan class="d" dx="18">◆</tspan><tspan dx="18">AWS ECS</tspan><tspan class="d" dx="18">◆</tspan></text>
+    </g>
+    <rect x="0" y="0" width="90" height="48" fill="url(#railFadeL)"/>
+    <rect x="1110" y="0" width="90" height="48" fill="url(#railFadeR)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="46.5" rx="12" fill="none" stroke="#27272A" stroke-width="1.2"/>
+</svg>

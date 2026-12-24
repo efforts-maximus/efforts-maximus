@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Bhavya Jain — Quant Developer and AI Systems Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0B0F"/>
+      <stop offset="55%" stop-color="#09090C"/>
+      <stop offset="100%" stop-color="#0D1014"/>
+    </linearGradient>
+    <radialGradient id="glowLime" cx="84%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#B4F838" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#B4F838" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#B4F838" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIce" cx="12%" cy="88%" r="38%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.13"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topHairline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27272A" stop-opacity="0.2"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#B4F838" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B4F838" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#B4F838" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13161C" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0C0E12" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B4F838" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B4F838" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B4F838" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="cadGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="388" rx="22"/>
+    </clipPath>
+    <clipPath id="hudClip">
+      <rect x="688" y="74" width="464" height="236" rx="14"/>
+    </clipPath>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes cursorBlink {
+        0%, 45% { opacity: 1; }
+        55%, 100% { opacity: 0.1; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; r: 4; }
+        50% { opacity: 0.45; r: 5.2; }
+      }
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 620; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes sweepX {
+        0% { transform: translateX(-180px); }
+        100% { transform: translateX(520px); }
+      }
+      .cursor { animation: cursorBlink 1.15s steps(1) infinite; }
+      .pulse { animation: pulseDot 2.1s ease-in-out infinite; }
+      .trace { stroke-dasharray: 620; animation: drawLine 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .sweep { animation: sweepX 5.5s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="390" fill="url(#bg)"/>
+    <rect width="1200" height="390" fill="url(#cadGrid)"/>
+    <rect width="1200" height="390" fill="url(#glowLime)"/>
+    <rect width="1200" height="390" fill="url(#glowIce)"/>
+
+    <!-- Top glowing accent hairline -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#topHairline)"/>
+
+    <!-- Swiss registration crosshairs -->
+    <g stroke="#52525B" stroke-width="1" stroke-opacity="0.7">
+      <path d="M 28 22 V 34 M 22 28 H 34"/>
+      <path d="M 1172 22 V 34 M 1166 28 H 1178"/>
+      <path d="M 28 356 V 368 M 22 362 H 34"/>
+      <path d="M 1172 356 V 368 M 1166 362 H 1178"/>
+    </g>
+
+    <!-- Top telemetry status bar -->
+    <line x1="48" y1="54" x2="1152" y2="54" stroke="#27272A" stroke-width="1"/>
+    <circle cx="58" cy="34" r="4" fill="#B4F838" class="pulse" filter="url(#softGlow)"/>
+    <text x="72" y="38" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#E4E4E7">ONLINE</text>
+    <text x="136" y="38" class="mono" font-size="11.5" letter-spacing="1.4" fill="#71717A">//  PORTFOLIO.V3</text>
+
+    <text x="1148" y="38" text-anchor="end" class="mono" font-size="11" letter-spacing="1.5" fill="#71717A">22.31°N · 87.31°E  —  IIT KHARAGPUR</text>
+
+    <!-- Left Editorial Identity Block -->
+    <g transform="translate(48, 86)">
+      <rect x="0" y="2" width="22" height="2" fill="#B4F838"/>
+      <text x="32" y="7" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#B4F838">QUANT DEVELOPER  /  AI SYSTEMS ENGINEER</text>
+
+      <text x="0" y="88" class="sans" font-size="82" font-weight="800" letter-spacing="-3.5" fill="#FAFAFA">BHAVYA</text>
+      <text x="0" y="162" class="sans" font-size="82" font-weight="800" letter-spacing="-3.5" fill="#FAFAFA">JAIN</text>
+      <rect x="196" y="145" width="26" height="13" fill="#B4F838" class="cursor"/>
+
+      <text x="2" y="198" class="sans" font-size="15.5" font-weight="400" fill="#A1A1AA">In-memory matching engines, neuro-symbolic valuation,</text>
+      <text x="2" y="220" class="sans" font-size="15.5" font-weight="400" fill="#A1A1AA">and deterministic multi-agent systems.</text>
+    </g>
+
+    <!-- Right Live Telemetry HUD Panel -->
+    <g>
+      <rect x="688" y="74" width="464" height="236" rx="14" fill="url(#hudBg)" stroke="#27272A" stroke-width="1"/>
+      <g clip-path="url(#hudClip)">
+        <!-- Subtle scan beam -->
+        <rect x="688" y="74" width="140" height="236" fill="url(#scanSweep)" class="sweep"/>
+
+        <!-- Panel header -->
+        <line x1="688" y1="108" x2="1152" y2="108" stroke="#1F242C" stroke-width="1"/>
+        <circle cx="708" cy="91" r="3" fill="#38BDF8"/>
+        <text x="720" y="95" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#D4D4D8">MICROSTRUCTURE.TRACE</text>
+        <text x="1134" y="95" text-anchor="end" class="mono" font-size="10.5" font-weight="600" letter-spacing="1" fill="#B4F838">&lt; 50ms WS</text>
+
+        <!-- Internal plot grid -->
+        <g stroke="#27272A" stroke-width="0.8" stroke-dasharray="3 5">
+          <line x1="704" y1="140" x2="1136" y2="140"/>
+          <line x1="704" y1="176" x2="1136" y2="176"/>
+          <line x1="704" y1="212" x2="1136" y2="212"/>
+          <line x1="704" y1="248" x2="1136" y2="248"/>
+        </g>
+
+        <!-- Animated Order-Book Depth Silhouette Bars along bottom -->
+        <g fill-opacity="0.26">
+          <rect x="706" y="226" width="12" height="32" rx="2" fill="#B4F838">
+            <animate attributeName="height" values="32;46;28;38;32" dur="3.4s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="226;212;230;220;226" dur="3.4s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="722" y="234" width="12" height="24" rx="2" fill="#B4F838">
+            <animate attributeName="height" values="24;38;20;30;24" dur="2.9s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="234;220;238;228;234" dur="2.9s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="738" y="218" width="12" height="40" rx="2" fill="#B4F838">
+            <animate attributeName="height" values="40;26;48;36;40" dur="3.8s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="218;232;210;222;218" dur="3.8s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="754" y="228" width="12" height="30" rx="2" fill="#B4F838">
+            <animate attributeName="height" values="30;44;24;34;30" dur="3.1s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="228;214;234;224;228" dur="3.1s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="770" y="236" width="12" height="22" rx="2" fill="#B4F838">
+            <animate attributeName="height" values="22;32;16;28;22" dur="2.6s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="236;226;242;230;236" dur="2.6s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="786" y="242" width="12" height="16" rx="2" fill="#B4F838">
+            <animate attributeName="height" values="16;28;14;22;16" dur="3.6s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="242;230;244;236;242" dur="3.6s" repeatCount="indefinite"/>
+          </rect>
+
+          <!-- Ask side -->
+          <rect x="1042" y="240" width="12" height="18" rx="2" fill="#F43F5E">
+            <animate attributeName="height" values="18;30;14;24;18" dur="3.2s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="240;228;244;234;240" dur="3.2s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="1058" y="232" width="12" height="26" rx="2" fill="#F43F5E">
+            <animate attributeName="height" values="26;18;36;22;26" dur="2.8s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="232;240;222;236;232" dur="2.8s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="1074" y="220" width="12" height="38" rx="2" fill="#F43F5E">
+            <animate attributeName="height" values="38;48;28;42;38" dur="3.7s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="220;210;230;216;220" dur="3.7s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="1090" y="226" width="12" height="32" rx="2" fill="#F43F5E">
+            <animate attributeName="height" values="32;22;40;30;32" dur="3.0s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="226;236;218;228;226" dur="3.0s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="1106" y="214" width="12" height="44" rx="2" fill="#F43F5E">
+            <animate attributeName="height" values="44;32;52;40;44" dur="3.5s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="214;226;206;218;214" dur="3.5s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="1122" y="222" width="12" height="36" rx="2" fill="#F43F5E">
+            <animate attributeName="height" values="36;48;26;38;36" dur="2.7s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="222;210;232;220;222" dur="2.7s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+
+        <!-- Secondary baseline model curve (ice blue) -->
+        <path d="M 706 206 C 742 200, 770 214, 804 196 C 838 178, 868 188, 902 170 C 936 152, 972 162, 1004 148 C 1040 134, 1084 142, 1134 126"
+              fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.55" stroke-dasharray="4 4"/>
+
+        <!-- Area fill under main signal path -->
+        <path d="M 706 218 L 736 204 L 764 210 L 796 184 L 826 190 L 860 162 L 892 172 L 926 144 L 958 154 L 994 128 L 1028 142 L 1064 122 L 1098 130 L 1134 114 L 1134 258 L 706 258 Z"
+              fill="url(#sparkFill)" opacity="0.55"/>
+
+        <!-- Main animated signal trace -->
+        <path id="signalPath"
+              d="M 706 218 L 736 204 L 764 210 L 796 184 L 826 190 L 860 162 L 892 172 L 926 144 L 958 154 L 994 128 L 1028 142 L 1064 122 L 1098 130 L 1134 114"
+              fill="none" stroke="#B4F838" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="trace" filter="url(#softGlow)"/>
+
+        <!-- Traveling telemetry dot -->
+        <circle r="4" fill="#FAFAFA" stroke="#B4F838" stroke-width="2" filter="url(#softGlow)">
+          <animateMotion dur="5.2s" repeatCount="indefinite" path="M 706 218 L 736 204 L 764 210 L 796 184 L 826 190 L 860 162 L 892 172 L 926 144 L 958 154 L 994 128 L 1028 142 L 1064 122 L 1098 130 L 1134 114"/>
+        </circle>
+
+        <!-- Bottom HUD metrics strip -->
+        <line x1="688" y1="262" x2="1152" y2="262" stroke="#1F242C" stroke-width="1"/>
+        <text x="706" y="282" class="mono" font-size="9.5" letter-spacing="1" fill="#71717A">LOB FLOW</text>
+        <text x="706" y="298" class="mono" font-size="12.5" font-weight="700" fill="#FAFAFA">60+ TPS</text>
+
+        <line x1="836" y1="270" x2="836" y2="300" stroke="#27272A" stroke-width="1"/>
+        <text x="854" y="282" class="mono" font-size="9.5" letter-spacing="1" fill="#71717A">MONTE CARLO</text>
+        <text x="854" y="298" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8">10,000 PATHS</text>
+
+        <line x1="1008" y1="270" x2="1008" y2="300" stroke="#27272A" stroke-width="1"/>
+        <text x="1026" y="282" class="mono" font-size="9.5" letter-spacing="1" fill="#71717A">AUDIT GATE</text>
+        <text x="1026" y="298" class="mono" font-size="12.5" font-weight="700" fill="#B4F838">100 / 100</text>
+      </g>
+    </g>
+
+    <!-- Bottom metadata bar -->
+    <line x1="48" y1="336" x2="1152" y2="336" stroke="#27272A" stroke-width="1"/>
+    <text x="48" y="362" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#E4E4E7">B.TECH · IIT KHARAGPUR</text>
+    <text x="255" y="362" class="mono" font-size="11.5" letter-spacing="1.2" fill="#52525B">|</text>
+    <text x="304" y="362" class="mono" font-size="11.5" letter-spacing="1.2" fill="#A1A1AA">CGPA 8.16 / 10</text>
+    <text x="441" y="362" class="mono" font-size="11.5" letter-spacing="1.2" fill="#52525B">|</text>
+    <text x="480" y="362" class="mono" font-size="11.5" letter-spacing="1.2" fill="#A1A1AA">BENGALURU / KHARAGPUR, IN</text>
+
+    <circle cx="912" cy="358" r="3" fill="#B4F838"/>
+    <text x="924" y="362" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#B4F838">OPEN TO QUANT &amp; AI ROLES</text>
+  </g>
+
+  <!-- Crisp outer hairline frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="22" fill="none" stroke="#27272A" stroke-width="1.5"/>
+</svg>

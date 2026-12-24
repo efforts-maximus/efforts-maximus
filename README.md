@@ -1,100 +1,99 @@
 <div align="center">
 
-# 🚀 Bhavya Jain
-### Quantitative Developer & AI Systems Engineer | IIT Kharagpur
+<a href="https://github.com/efforts-maximus">
+  <img src="./assets/hero.svg" width="100%" alt="Bhavya Jain — Quant Developer & AI Systems Engineer, IIT Kharagpur" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Quantitative+Developer+%7C+Low-Latency+Go;AI+%26+LLM+Systems+Architect+%7C+Autonomous+AI+Agents;IIT+Kharagpur+(B.Tech+CGPA+8.16%2F10);In-Memory+Matching+Engines+%26+LOB+Simulators)](https://git.io/typing-svg)
+<br /><br />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=efforts-maximus&label=PROFILE%20VIEWS&color=00f2fe&style=for-the-badge" alt="Profile Views" />
+  <a href="mailto:bhavyajain200569@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email Bhavya" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/bhavya-jain-4a5334318/"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://x.com/bhavya_jain___"><img src="./assets/btn-x.svg" height="38" alt="X" /></a>&nbsp;&nbsp;
+  <a href="https://full-stacked-exchange-simulator-alg-zeta.vercel.app"><img src="./assets/btn-live.svg" height="38" alt="Live Exchange Simulator" /></a>
 </p>
 
+<br />
+
+<img src="./assets/marquee.svg" width="100%" alt="Go · Limit Order Book · C++ · Python · Neuro-Symbolic AI · DCF · Monte Carlo · CrewAI" />
+
+</div>
+
+<br />
+
+<sub><b>01 — SELECTED WORK</b></sub>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/bhavya-jain-4a5334318/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://github.com/efforts-maximus/equisight-cfa-agent">
+    <img src="./assets/project-equisight.svg" width="100%" alt="EquiSight Terminal — Neuro-Symbolic Equity Research & Valuation" />
   </a>
+</p>
+
+> **EquiSight** splits equity research down the middle: pure Python/NumPy/SciPy engines compute 5-Way DuPont ROE, Altman Z-Scores, 2-Stage FCFF DCFs with H-Model terminal values, `brentq` Reverse-DCF implied growth, and 10,000-path Monte Carlo distributions, with live US/NSE ingestion and universal multi-currency FX normalization (`GBp`/`ZAc`, live FX pairs + cross-rate fallback). A 5-agent CrewAI workflow writes the Bull/Bear filing debate grounded in `[FILING-CHUNK-X]` tags, audited by a 3-layer self-healing gate targeting `100.0/100`.
+>
+> [Source & Docs](https://github.com/efforts-maximus/equisight-cfa-agent)
+
+<details>
+  <summary><sub><b>View EquiSight live terminal captures</b></sub></summary>
+  <br />
+  <table align="center">
+    <tr>
+      <td width="50%">
+        <img src="https://raw.githubusercontent.com/efforts-maximus/equisight-cfa-agent/main/outputs/screenshots/home_command_center.png" alt="EquiSight Command Center" />
+      </td>
+      <td width="50%">
+        <img src="https://raw.githubusercontent.com/efforts-maximus/equisight-cfa-agent/main/outputs/screenshots/tab1_football_field.png" alt="EquiSight Valuation Football Field" />
+      </td>
+    </tr>
+  </table>
+</details>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/efforts-maximus/Full-Stacked-Exchange-Simulator---Algorithmic-Trading-Terminal">
+    <img src="./assets/project-exchange.svg" width="100%" alt="Synthetic Bull — Go Limit Order Book & Algorithmic Trading Terminal" />
+  </a>
+</p>
+
+> **Synthetic Bull** runs a pure-Go in-memory Limit Order Book (strict price-time priority for `LIMIT`, `MARKET`, and `STOP_LIMIT` orders with short selling), a per-symbol Geometric Brownian Motion market generator pushing 60+ trades/sec across 8 assets, pure-Go SQLite WAL persistence (`modernc.org/sqlite`), 17 REST endpoints + WebSocket hub, and 32 concurrent Python quant bots across 4 strategies (`MarketMaker`, `Momentum MACD`, `RSI Alpha`, `Bollinger Mean Reversion`) behind a Next.js 16 terminal.
+>
+> [Live Terminal](https://full-stacked-exchange-simulator-alg-zeta.vercel.app) &nbsp;·&nbsp; [Source & Docs](https://github.com/efforts-maximus/Full-Stacked-Exchange-Simulator---Algorithmic-Trading-Terminal)
+
+<br />
+
+<sub><b>02 — CAPABILITIES &amp; STACK</b></sub>
+
+<p align="center">
+  <img src="./assets/stack-matrix.svg" width="100%" alt="Systems, Quant, AI/Agents, and Interface Stack" />
+</p>
+
+<br />
+
+<sub><b>03 — PRINCIPLES</b></sub>
+
+- **Math stays deterministic.** Models write prose and weigh evidence; Python, NumPy, SciPy, and Go handle the numbers.
+- **State survives restarts.** WAL-mode SQLite, strict Pydantic v2 contracts, and order-book recovery over wishful thinking.
+- **Ship the surface.** Engines aren't finished until someone can watch them tick in a browser or poke them from a CLI.
+
+<br />
+
+<p align="center">
   <a href="mailto:bhavyajain200569@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://x.com/bhavya_jain___">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://github.com/efforts-maximus">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="./assets/footer.svg" width="100%" alt="Open to high-signal work — Quant Dev & AI Systems" />
   </a>
 </p>
 
-</div>
-
----
-
-### ⚡ Technical Profile
-
-```go
-package bhavya
-
-type QuantitativeDeveloper struct {
-    Name        string   // "Bhavya Jain"
-    AlmaMater   string   // "IIT Kharagpur (CGPA: 8.16 / 10)"
-    CoreFocus   []string // {"Low-Latency Matching Engines", "LOB Simulators", "Autonomous AI Agents"}
-    Languages   []string // {"Go", "C++", "Python", "SQL", "TypeScript"}
-    Status      string   // "Open for High-Impact Remote Quant & AI Systems Roles"
-}
-```
-
----
-
-## 🛠️ Tech Stack & Systems Architecture
-
-<div align="center">
-
-| Domain | Technologies & Infrastructure |
-| :--- | :--- |
-| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC292B?style=flat-square&logo=postgresql&logoColor=white) |
-| **Quant & Low Latency** | ![LOB](https://img.shields.io/badge/In--Memory_LOB-00E676?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white) ![GBM Sim](https://img.shields.io/badge/GBM_Market_Sim-FF6D00?style=flat-square) ![Order Routing](https://img.shields.io/badge/Matching_Engine-7928CA?style=flat-square) |
-| **AI Systems & Agents** | ![AI Agents](https://img.shields.io/badge/Autonomous_AI_Agents-0467DF?style=flat-square&logo=openai&logoColor=white) ![Supabase Vector](https://img.shields.io/badge/Supabase_Vector-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) |
-| **Cloud & DevOps** | ![AWS ECS](https://img.shields.io/badge/AWS_ECS_Fargate-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![SQLite WAL](https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
-
-</div>
-
----
-
-## 🚀 Flagship Engineering Projects
-
-### 📈 1. High-Performance Limit Order Book (LOB) & Market Simulator
-> *In-memory financial exchange engine with stochastic Geometric Brownian Motion liquidity simulation.*
-
-```
-[In-Memory Order Book (Go)]  ──(Trade Events)──►  [WebSocket Stream]  ──►  [Next.js Terminal]
-       ▲                                                 │                      │
-       │                                                 ▼                      ▼
-[GBM Market Sim (8 Assets)]                       [<50ms Latency]       [Depth Visualizer]
-```
-
-- **In-Memory Go Engine:** Engineered deterministic Limit Order Book matching with strict price-time priority for Limit, Market, and Cancel operations.
-- **Stochastic Price Discovery:** Built a Geometric Brownian Motion (GBM) liquidity simulator sustaining **60–100 synthetic trades/sec**.
-- **Ultra-Low Latency:** Real-time WebSocket streaming pipeline delivering **sub-50ms** execution-to-chart latency.
-- **Autonomous Quant Bots:** Integrated 4 Python algorithmic strategies (Avellaneda-Stoikov Market Making with inventory skew, Momentum MACD, Mean Reversion Bollinger Bands).
-- **Cloud Native:** Containerized 3-service architecture deployed on **AWS ECS Fargate** with persistent **SQLite WAL mode**.
-
----
-
-### 🧠 2. Frammer AI — Autonomous NLQ Text-to-SQL Analytics Agent
-> *Semantic vector-retrieval pipeline eliminating hallucinations in enterprise data workflows.*
-
-- **Autonomous Text-to-SQL Agent:** Natural Language Query interface translating plain English prompts into production SQL via autonomous AI agent pipelines.
-- **Vector Schema Pruning:** Embeds database DDLs in **Supabase Vector Search**, slashing token consumption by **70%** and preventing schema hallucinations.
-- **High Concurrency:** Scaled parallel analytics dashboard rendering using a multi-threaded Python `ThreadPoolExecutor`.
-
----
-
-<div align="center">
-
-### 📬 Let's Connect & Build High-Performance Systems!
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavya-jain-4a5334318/)
-[![Email Me](https://img.shields.io/badge/Email_Bhavya-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhavyajain200569@gmail.com)
-
-*Designed with precision for Quantitative Trading & AI Systems Engineering.*
-
-</div>
+<p align="center">
+  <sub>
+    <a href="mailto:bhavyajain200569@gmail.com">bhavyajain200569@gmail.com</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/bhavya-jain-4a5334318/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://x.com/bhavya_jain___">X</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/efforts-maximus/equisight-cfa-agent">EquiSight</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/efforts-maximus/Full-Stacked-Exchange-Simulator---Algorithmic-Trading-Terminal">Synthetic Bull</a>
+  </sub>
+</p>
