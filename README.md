@@ -7,7 +7,7 @@
 <br /><br />
 
 <p align="center">
-  <a href="mailto:bhavyajain200569@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email Bhavya" /></a>&nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bhavyajain200569@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email Bhavya" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/bhavya-jain-4a5334318/"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://x.com/bhavya_jain___"><img src="./assets/btn-x.svg" height="38" alt="X" /></a>&nbsp;&nbsp;
   <a href="https://full-stacked-exchange-simulator-alg-zeta.vercel.app"><img src="./assets/btn-live.svg" height="38" alt="Live Exchange Simulator" /></a>
@@ -79,7 +79,7 @@
 <br />
 
 <p align="center">
-  <a href="mailto:bhavyajain200569@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bhavyajain200569@gmail.com">
     <img src="./assets/footer.svg" width="100%" alt="Open to high-signal work — Quant Dev & AI Systems" />
   </a>
 </p>
